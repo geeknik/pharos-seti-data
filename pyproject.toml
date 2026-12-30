@@ -26,7 +26,7 @@ dependencies = [
     "numpy==2.4.6; python_version < '3.12'",
     "numpy==2.5.1; python_version >= '3.12'",
     "pandas==3.0.5",
-    "pyarrow==25.0.0",
+    "pyarrow==26.0.1",
     "scikit-learn==1.9.0",
     "scipy==1.17.1; python_version < '3.12'",
     "scipy==1.18.0; python_version >= '3.12'",
